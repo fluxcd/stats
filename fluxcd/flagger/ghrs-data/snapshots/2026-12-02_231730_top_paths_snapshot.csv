@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/fluxcd/flagger,371,262
+/fluxcd/flagger/issues,63,18
+/fluxcd/flagger/pulls,42,11
+/fluxcd/flagger/releases,41,30
+/fluxcd/flagger/issues/1663,24,23
+/fluxcd/flagger/blob/main/CHANGELOG.md,21,17
+/fluxcd/flagger/tree/main/charts,16,7
+/fluxcd/flagger/blob/main/docs/gitbook/faq.md,14,6
+/fluxcd/flagger/issues/1357,12,4
+/fluxcd/flagger/tree/main/charts/flagger,12,4
