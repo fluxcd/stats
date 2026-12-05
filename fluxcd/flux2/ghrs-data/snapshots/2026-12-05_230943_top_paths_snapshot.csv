@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/fluxcd/flux2,1323,958
+/fluxcd/flux2/releases,887,575
+/fluxcd/flux2/discussions/5572,367,202
+/fluxcd/flux2/releases/tag/v2.10.1,279,200
+/fluxcd/flux2/issues,180,72
+/fluxcd/flux2/releases/tag/v2.10.0,100,69
+/fluxcd/flux2/discussions,94,37
+/fluxcd/flux2/compare/v2.10.0...v2.10.1,81,32
+/fluxcd/flux2/pull/6179,77,36
+/fluxcd/flux2/pull/6185,77,31
