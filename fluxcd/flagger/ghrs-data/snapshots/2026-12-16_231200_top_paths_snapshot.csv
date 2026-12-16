@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/fluxcd/flagger,330,219
+/fluxcd/flagger/issues,81,34
+/fluxcd/flagger/pulls,77,17
+/fluxcd/flagger/releases,24,18
+/fluxcd/flagger/issues/1663,23,22
+/fluxcd/flagger/blob/main/CHANGELOG.md,20,17
+/fluxcd/flagger/pull/1972,17,3
+/fluxcd/flagger/blob/main/kustomize/tester/service.yaml,13,1
+/fluxcd/flagger/issues/2007,12,7
+/fluxcd/flagger/releases/tag/v1.45.0,10,10
