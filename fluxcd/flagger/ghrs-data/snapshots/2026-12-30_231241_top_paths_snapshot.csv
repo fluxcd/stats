@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/fluxcd/flagger,293,196
+/fluxcd/flagger/pulls,51,22
+/fluxcd/flagger/issues,49,20
+/fluxcd/flagger/releases,32,23
+/fluxcd/flagger/issues/1663,23,16
+/fluxcd/flagger/blob/main/CHANGELOG.md,19,17
+/fluxcd/flagger/releases/tag/v1.45.0,10,10
+/fluxcd/flagger/actions,10,8
+/fluxcd/flagger/blob/main/kustomize/podinfo/deployment.yaml,9,4
+/fluxcd/flagger/issues/1914,8,8
